@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisanal Eco-Friendly Kitchenware | Premier India Sourcing & Solutions</title>
+    <style>
+        /* --- Google Font --- */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        /* --- CSS Reset & Base Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3 {
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #000;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: #1565C0; /* Blue */
+            color: #fff;
+            border: 2px solid #1565C0;
+        }
+
+        .btn-primary:hover {
+            background-color: #0D47A1; /* Darker Blue */
+            border-color: #0D47A1;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #333;
+            border: 2px solid #333;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* --- Header --- */
+        .site-header {
+            background-color: #fff;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #000;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            position: relative;
+        }
+        
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #1565C0; /* Blue */
+            transition: width 0.3s ease;
+        }
+        
+        .main-nav a:hover::after {
+            width: 100%;
+        }
+
+        /* --- Hero Section (From First Image) --- */
+        .hero {
+            background: url('image_d7afb5.jpg') no-repeat center center/cover;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            color: #555;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero-cta {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        /* --- WP Cards Section (From Second Image) --- */
+        .wp-cards {
+            padding: 80px 0;
+        }
+        .wp-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+        .wp-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+        }
+        .wp-card .icon {
+            background-color: #1976D2; /* Brighter Blue */
+            color: #fff;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .wp-card h3 {
+            font-size: 1.8rem;
+            color: #0D47A1; /* Dark Blue */
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
+        .wp-card p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* --- Services Section --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: flex-start;
+        }
+        .service-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+        .service-item .icon {
+            flex-shrink: 0;
+        }
+        .service-item img {
+            height: 40px;
+        }
+        .service-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+        .service-item p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+        
+        /* --- Process Flow Section --- */
+        .process-flow {
+            background-color: #f8f9fa; /* Light Grey */
+        }
+        .flow-chart {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            overflow-x: auto;
+            padding: 20px 0;
+        }
+        .flow-chart::before {
+            content: '';
+            position: absolute;
+            top: 45px;
+            left: 5%;
+            width: 90%;
+            height: 2px;
+            background-color: #ccc;
+            z-index: 1;
+        }
+        .flow-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 150px;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 2;
+        }
+        .flow-step .icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: #fff;
+            border: 2px solid #ccc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+        .flow-step .icon img {
+            height: 30px;
+        }
+        .flow-step h3 {
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+        .flow-step p {
+            font-size: 0.85rem;
+            color: #666;
+        }
+        .flow-step:hover .icon {
+            border-color: #1565C0; /* Blue */
+            background-color: #E3F2FD; /* Light Blue */
+        }
+
+        /* --- Top Export Products Section --- */
+        .top-exports {
+            background-color: #E3F2FD; /* Light Blue */
+        }
+        .export-products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .export-product-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .export-product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        .export-product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .export-product-card h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+
+        /* --- Product Categories Section --- */
+        .product-categories {
+            background-color: #f8f9fa; /* Light Grey */
+        }
+        .product-categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .category-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            display: block;
+            text-decoration: none;
+        }
+        .category-card img {
+            width: 100%;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .category-card .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            padding: 20px;
+            text-align: center;
+        }
+        .category-card h3 {
+            color: #fff;
+            font-size: 1.5rem;
+        }
+        .category-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* --- Customer Reviews Section --- */
+        .reviews {
+            background-color: #fff;
+        }
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .review-card {
+            background-color: #f8f9fa; /* Light Grey */
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .review-card .author-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .review-card .author-info img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+        .review-card .author {
+            font-weight: 600;
+        }
+        .review-card p {
+            font-style: italic;
+        }
+
+        /* --- Contact Section --- */
+        .contact {
+            background: url('https://placehold.co/1920x800/dddddd/ffffff?text=Food+Background') no-repeat center center/cover;
+            padding: 80px 0;
+        }
+        .contact-container {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        .contact-form {
+            max-width: 500px;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+        .contact-form h3 {
+            margin-bottom: 5px;
+            color: #000;
+            font-size: 1.8rem;
+        }
+        .contact-form p {
+            margin-bottom: 30px;
+            color: #666;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f8f9fa;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+        }
+        .form-group textarea {
+            height: 140px;
+            resize: vertical;
+        }
+        .contact-form .btn {
+            width: 100%;
+        }
+
+        /* --- FAQ Section --- */
+        .faq {
+            background-color: #f8f9fa; /* Light Grey */
+        }
+        .faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px 40px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .faq-item .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            cursor: pointer;
+            border-bottom: 1px solid #ddd;
+        }
+        .faq-item .faq-question h3 {
+            font-size: 1rem;
+            font-weight: 500;
+        }
+        .faq-item .faq-question .toggle-icon {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #1565C0; /* Blue */
+        }
+        .faq-item .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+            padding: 0 15px;
+        }
+        .faq-item .faq-answer p {
+            padding: 15px 0;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 200px; /* Adjust as needed */
+        }
+        
+        /* --- Footer --- */
+        .site-footer {
+            background-color: #212529;
+            color: #f8f9fa;
+            padding-top: 60px;
+        }
+        .pre-footer-cta {
+            background: linear-gradient(90deg, #1976D2 0%, #0D47A1 100%);
+            border-radius: 15px;
+            padding: 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+        .pre-footer-cta h2 {
+            color: #fff;
+            text-align: left;
+            margin: 0;
+            font-size: 2rem;
+        }
+        .pre-footer-cta p {
+            color: #e9ecef;
+            margin: 0;
+        }
+        .pre-footer-cta .btn {
+            background-color: #fff;
+            color: #333;
+            border: none;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            padding-bottom: 60px;
+        }
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .footer-col p {
+            color: #adb5bd;
+            font-size: 0.9rem;
+            max-width: 250px;
+        }
+        .footer-col ul {
+            list-style: none;
+        }
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+        .footer-col ul a {
+            color: #adb5bd;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .footer-col ul a:hover {
+            color: #fff;
+        }
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .social-links a img {
+            height: 20px;
+        }
+        .newsletter-form {
+            display: flex;
+        }
+        .newsletter-form input {
+            flex-grow: 1;
+            padding: 10px;
+            border: 1px solid #495057;
+            background-color: #343a40;
+            color: #fff;
+            border-radius: 5px 0 0 5px;
+        }
+        .newsletter-form button {
+            padding: 10px 15px;
+            border: none;
+            background-color: #1565C0; /* Blue */
+            color: #fff;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+        .footer-bottom {
+            border-top: 1px solid #343a40;
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+            color: #adb5bd;
+        }
+        .footer-bottom-links a {
+            color: #adb5bd;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .footer-bottom-links a:hover {
+            color: #fff;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 992px) {
+            h2 { font-size: 2.2rem; }
+            .services-grid { grid-template-columns: 1fr; }
+            .flow-chart {
+                flex-wrap: nowrap; /* Allow horizontal scroll */
+                justify-content: flex-start;
+            }
+            .flow-chart::before { display: none; }
+        }
+
+        @media (max-width: 768px) {
+            .main-nav { display: none; } /* Simple hiding for demo */
+            .hero h1 { font-size: 2.5rem; }
+            section { padding: 60px 0; }
+            .hero-cta, .pre-footer-cta { flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+            .pre-footer-cta h2 { text-align: center; }
+            .contact-container { justify-content: center; }
+            .faq-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; gap: 10px; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">Arbhu Enterprises</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#cta" class="btn btn-primary">Talk to Expert</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1>350+ Sustainable Products. One Seamless Import Experience.</h1>
+                <p>Discover India’s best eco-friendly exports, get instant shipping quotes, and track your order from factory to warehouse — air, sea, rail, or road.</p>
+                <div class="hero-cta">
+                    <a href="#products" class="btn btn-primary">Browse Products</a>
+                    <a href="#cta" class="btn btn-secondary">Talk to Expert</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="wp-cards">
+            <div class="container">
+                <div class="wp-cards-grid">
+                    <div class="wp-card">
+                        <div class="icon">?</div>
+                        <h3>1500+ SKUs</h3>
+                        <p>A complete catalogue of sustainable products — palm leaf plates, wooden cutlery, kitchenware, and more.</p>
+                    </div>
+                    <div class="wp-card">
+                        <div class="icon">?</div>
+                        <h3>34+ Countries Covered</h3>
+                        <p>Air, sea, rail, road — we handle packing, paperwork, freight, and clearance.</p>
+                    </div>
+                    <div class="wp-card">
+                        <div class="icon">?</div>
+                        <h3>139+ White Labelling Projects</h3>
+                        <p>Custom branding and packaging for clients across 20+ countries.</p>
+                    </div>
+                    <div class="wp-card">
+                        <div class="icon">?</div>
+                        <h3>MOQ starts with 5 cbm</h3>
+                        <p>Start with LCL or scale to full container loads at your pace.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div>
+                        <div class="service-item">
+                            <div class="icon"><img src="https://placehold.co/40x40/1565C0/ffffff?text=S" alt="Icon"></div>
+                            <div><h3>Supplier Consolidation</h3><p>We handle the chaos. Many vendors, one point of contact. No more 17 WhatsApp groups for one answer.</p></div>
+                        </div>
+                        <div class="service-item">
+                            <div class="icon"><img src="https://placehold.co/40x40/1565C0/ffffff?text=C" alt="Icon"></div>
+                            <div><h3>SKU Curation</h3><p>Only products proven to sell in your market. No pretty-but-pointless catalog fillers eating your capital.</p></div>
+                        </div>
+                        <div class="service-item">
+                            <div class="icon"><img src="https://placehold.co/40x40/1565C0/ffffff?text=F" alt="Icon"></div>
+                            <div><h3>Freight Consolidation</h3><p>Ship from multiple factories in a single container. One shipment. One invoice. One less headache.</p></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="service-item">
+                            <div class="icon"><img src="https://placehold.co/40x40/1565C0/ffffff?text=Q" alt="Icon"></div>
+                            <div><h3>Pre-Shipment QC</h3><p>We inspect before it leaves India. No “oh, this batch is slightly different” surprises when it lands.</p></div>
+                        </div>
+                        <div class="service-item">
+                            <div class="icon"><img src="https://placehold.co/40x40/1565C0/ffffff?text=L" alt="Icon"></div>
+                            <div><h3>Lead Time Compliance</h3><p>Deadlines are deadlines. We ship when promised. No ghosting. No mysterious delays.</p></div>
+                        </div>
+                        <div class="service-item">
+                            <div class="icon"><img src="https://placehold.co/40x40/1565C0/ffffff?text=W" alt="Icon"></div>
+                            <div><h3>Destination Warehousing & 3PL</h3><p>We store, pick, pack, and ship from your own market — faster deliveries, lower last-mile costs.</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-flow">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="flow-chart">
+                    <div class="flow-step">
+                        <div class="icon"><img src="https://placehold.co/40x40/ffffff/000000?text=1" alt=""></div>
+                        <h3>Order Confirmation</h3><p>Purchase order locked, terms agreed.</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="icon"><img src="https://placehold.co/40x40/ffffff/000000?text=2" alt=""></div>
+                        <h3>Manufacturing</h3><p>Factories kick off production.</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="icon"><img src="https://placehold.co/40x40/ffffff/000000?text=3" alt=""></div>
+                        <h3>Quality Inspection</h3><p>Early-stage and final checks.</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="icon"><img src="https://placehold.co/40x40/ffffff/000000?text=4" alt=""></div>
+                        <h3>Packaging</h3><p>Shelf-ready packaging begins.</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="icon"><img src="https://placehold.co/40x40/ffffff/000000?text=5" alt=""></div>
+                        <h3>Dispatch & Sailing</h3><p>Goods leave factory, paperwork handled.</p>
+                    </div>
+                    <div class="flow-step">
+                        <div class="icon"><img src="https://placehold.co/40x40/ffffff/000000?text=6" alt=""></div>
+                        <h3>Warehouse & 3PL</h3><p>Cargo arrives for last-mile delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="top-exports" class="top-exports">
+            <div class="container">
+                <h2>Top Export Products in Home Kitchen & Decor</h2>
+                <p class="section-subtitle">Sustainable products for private label, high margins, minimal documentation, compliance & regulation. Ships Via Sea/Air</p>
+                <div class="export-products-grid">
+                    <div class="export-product-card">
+                        <img src="https://placehold.co/300x200/cccccc/ffffff?text=Palm+Leaf+Plates" alt="Palm Leaf Plates">
+                        <h3>Palm Leaf Plates</h3>
+                    </div>
+                    <div class="export-product-card">
+                        <img src="https://placehold.co/300x200/cccccc/ffffff?text=Birchwood+Cutlery" alt="Birchwood Cutlery">
+                        <h3>Birchwood Cutlery</h3>
+                    </div>
+                    <div class="export-product-card">
+                        <img src="https://placehold.co/300x200/cccccc/ffffff?text=Bamboo+Toothbrush" alt="Bamboo Toothbrush">
+                        <h3>Bamboo Toothbrush</h3>
+                    </div>
+                    <div class="export-product-card">
+                        <img src="https://placehold.co/300x200/cccccc/ffffff?text=Bamboo+Tissue" alt="Bamboo Tissue">
+                        <h3>Bamboo Tissue</h3>
+                    </div>
+                    <div class="export-product-card">
+                        <img src="https://placehold.co/300x200/cccccc/ffffff?text=Bagasse+Tableware" alt="Bagasse Tableware">
+                        <h3>Bagasse Tableware</h3>
+                    </div>
+                    <div class="export-product-card">
+                        <img src="https://placehold.co/300x200/cccccc/ffffff?text=Sal+Leaf+Tableware" alt="Sal Leaf Disposable Tableware">
+                        <h3>Sal Leaf Disposable Tableware</h3>
+                    </div>
+                    <div class="export-product-card">
+                        <img src="https://placehold.co/300x200/cccccc/ffffff?text=Coconut+Shell+Bowls" alt="Coconut Shell Bowls">
+                        <h3>Coconut Shell Bowls</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="product-categories">
+            <div class="container">
+                <h2>Our Product Categories</h2>
+                <div class="product-categories-grid">
+                    <a href="#" class="category-card">
+                        <img src="https://placehold.co/400x300/cccccc/ffffff?text=Palm+Leaf+Plates" alt="Palm Leaf Plates">
+                        <div class="overlay"><h3>Palm Leaf Plates</h3></div>
+                    </a>
+                    <a href="#" class="category-card">
+                        <img src="https://placehold.co/400x300/cccccc/ffffff?text=Wooden+Cutlery" alt="Wooden Cutlery">
+                        <div class="overlay"><h3>Wooden Cutlery</h3></div>
+                    </a>
+                    <a href="#" class="category-card">
+                        <img src="https://placehold.co/400x300/cccccc/ffffff?text=Kitchenware" alt="Kitchenware">
+                        <div class="overlay"><h3>Kitchenware</h3></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2>What Our Clients Say</h2>
+                <div class="review-grid">
+                    <div class="review-card">
+                        <div class="author-info">
+                            <img src="https://placehold.co/50x50/cccccc/ffffff?text=JD" alt="Client Logo">
+                            <span class="author">- John D., USA</span>
+                        </div>
+                        <p>"The supplier consolidation service is a game-changer. Arbhu turned a chaotic process with 5 different factories into one simple weekly update. Huge time saver."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="author-info">
+                            <img src="https://placehold.co/50x50/cccccc/ffffff?text=MS" alt="Client Logo">
+                             <span class="author">- Maria S., Germany</span>
+                        </div>
+                        <p>"Their pre-shipment QC is incredibly thorough. We haven't had a single quality issue since we started working with them. The peace of mind is invaluable."</p>
+                    </div>
+                    <div class="review-card">
+                         <div class="author-info">
+                            <img src="https://placehold.co/50x50/cccccc/ffffff?text=DL" alt="Client Logo">
+                            <span class="author">- David L., Australia</span>
+                        </div>
+                        <p>"We used their white-labelling service for a new product line. The branding was perfect and the market response has been fantastic. Highly recommend."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container contact-container">
+                <form class="contact-form">
+                    <h3>Contact Us</h3>
+                    <p>We're Always Here To Help You Make Eco-Friendly Choices.</p>
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email *" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message *" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How Long Does A Bagasse Tableware Product Take To Decompose?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                     <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How Many Colors Can I Choose For My Bagasse Tableware Products?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is Sugas Bagasse Tableware Safe For Food Contact?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do You Provide Samples? Is It Free Or Extra?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What Are The Dimensions Of Your Sugarcane Tableware Products?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I Customize On The Products Or Package?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What Is The Standard Production Time For Each Order?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What Price Terms Are Acceptable?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What's Your Payment Terms?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How Many Colors Can I Choose For My Bagasse Tableware Products?</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="pre-footer-cta">
+                <div>
+                    <h2>Ready to Grow Your Business?</h2>
+                    <p>Join thousands of satisfied B2B clients who trust us for their sourcing and manufacturing needs.</p>
+                </div>
+                <a href="#" class="btn">GET STARTED →</a>
+            </div>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Arbhu Enterprises Inc.</h4>
+                    <p>Leading the world in sustainable, high-quality dinnerware made from fallen palm leaves.</p>
+                    <div class="social-links">
+                        <a href="#"><img src="https://placehold.co/20x20/ffffff/000000?text=f" alt="Facebook"></a>
+                        <a href="#"><img src="https://placehold.co/20x20/ffffff/000000?text=t" alt="Twitter"></a>
+                        <a href="#"><img src="https://placehold.co/20x20/ffffff/000000?text=in" alt="LinkedIn"></a>
+                        <a href="#"><img src="https://placehold.co/20x20/ffffff/000000?text=i" alt="Instagram"></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">B2B Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Connected</h4>
+                    <p>Get the latest on new products and promotions.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2024 Arbhu Enterprises Inc. All Rights Reserved.</span>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const faqItems = document.querySelectorAll('.faq-item');
+
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                const icon = question.querySelector('.toggle-icon');
+
+                question.addEventListener('click', () => {
+                    const currentlyActive = document.querySelector('.faq-item.active');
+                    
+                    if (currentlyActive && currentlyActive !== item) {
+                        currentlyActive.classList.remove('active');
+                        currentlyActive.querySelector('.toggle-icon').textContent = '+';
+                    }
+
+                    item.classList.toggle('active');
+                    if (item.classList.contains('active')) {
+                        icon.textContent = '-';
+                    } else {
+                        icon.textContent = '+';
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
